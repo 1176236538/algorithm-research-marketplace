@@ -1,0 +1,146 @@
+{
+  "name": "algorithm-research",
+  "owner": {
+    "name": "Personal Algorithm Research Marketplace"
+  },
+  "metadata": {
+    "description": "Curated Claude Code skills for statistical modeling, time-series anomaly detection and rigorous research."
+  },
+  "plugins": [
+    {
+      "name": "aeon",
+      "description": "Time-series machine learning: forecasting, segmentation, change-point workflows and anomaly detection.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./aeon"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/aeon"
+    },
+    {
+      "name": "statsmodels",
+      "description": "Statistical modeling, regression, time-series models and diagnostics.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./statsmodels"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statsmodels"
+    },
+    {
+      "name": "scikit-learn",
+      "description": "Classical machine learning, regression, anomaly detection, validation and model evaluation.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./scikit-learn"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scikit-learn"
+    },
+    {
+      "name": "statistical-analysis",
+      "description": "Statistical analysis, hypothesis testing, inference and interpretation.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./statistical-analysis"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statistical-analysis"
+    },
+    {
+      "name": "exploratory-data-analysis",
+      "description": "Exploratory data analysis, data quality checks, distributions and outlier inspection.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./exploratory-data-analysis"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/exploratory-data-analysis"
+    },
+    {
+      "name": "scientific-critical-thinking",
+      "description": "Critically review research assumptions, experimental design, confounding and evidence quality.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./scientific-critical-thinking"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-critical-thinking"
+    },
+    {
+      "name": "scientific-brainstorming",
+      "description": "Generate and compare research hypotheses, candidate methods and experiment directions.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./scientific-brainstorming"
+      ],
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-brainstorming"
+    },
+    {
+      "name": "experiment-audit",
+      "description": "Audit experiment integrity, evaluation fairness, reproducibility and evidence quality.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./experiment-audit"
+      ],
+      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/main/skills/experiment-audit"
+    },
+    {
+      "name": "result-to-claim",
+      "description": "Translate experimental results into appropriately scoped claims and identify missing evidence.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "strict": false,
+      "skills": [
+        "./result-to-claim"
+      ],
+      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/main/skills/result-to-claim"
+    }
+  ]
+}
